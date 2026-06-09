@@ -181,6 +181,3 @@ POST /scan/confirm { resi_number }
 
 ---
 
-## Kontak
-
-Dibangun dengan Kiro.
